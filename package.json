@@ -14,26 +14,26 @@
   "type": "module",
   "exports": {
     ".": {
-      "types": "./dist/oklch.d.ts",
-      "default": "./dist/oklch.js"
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
     },
     "./wheel": {
-      "types": "./dist/oklch-wheel.d.ts",
-      "default": "./dist/oklch-wheel.js"
+      "types": "./dist/components/oklch-wheel.d.ts",
+      "default": "./dist/components/oklch-wheel.js"
     },
     "./palette": {
-      "types": "./dist/oklch-palette.d.ts",
-      "default": "./dist/oklch-palette.js"
+      "types": "./dist/components/oklch-palette.d.ts",
+      "default": "./dist/components/oklch-palette.js"
     }
   },
   "files": [
     "dist"
   ],
   "sideEffects": [
-    "./src/oklch-wheel.ts",
-    "./src/oklch-palette.ts",
-    "./dist/oklch-wheel.js",
-    "./dist/oklch-palette.js"
+    "./src/components/oklch-wheel.ts",
+    "./src/components/oklch-palette.ts",
+    "./dist/components/oklch-wheel.js",
+    "./dist/components/oklch-palette.js"
   ],
   "scripts": {
     "dev": "vite",

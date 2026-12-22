@@ -68,7 +68,9 @@ Colors aren't gamut-mapped: the browser maps them to the screen when it paints. 
 
 - `oklch(l, c, h)`: make a color (normalizes hue, clamps lightness).
 - `rotate(c, deg)`, `withL(c, l)`, `withC(c, chroma)`.
-- `fromHex("#rrggbb")`, `fromRgb(r, g, b)` (0–255).
+- `fromHex("#rrggbb")`, `fromRgb({ r, g, b })` (0–255).
+- `toHex(c)`, `toRgb(c)` → `{ r, g, b }`. Colors outside sRGB lose chroma (keeping L and hue) until they fit.
+- `inSrgb(c)`, `toSrgbGamut(c)`.
 - `fromCss("oklch(…)")`, `toCss(c)`.
 
 ## Web component

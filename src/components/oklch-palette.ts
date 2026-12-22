@@ -1,8 +1,8 @@
 import { LitElement, html, css } from "lit";
 import { customElement, property, query, state } from "lit/decorators.js";
 import { live } from "lit/directives/live.js";
-import * as k from "./oklch.js";
-import type { Oklch } from "./oklch.js";
+import * as k from "../index.js";
+import type { Oklch } from "../index.js";
 import type { WheelChange } from "./oklch-wheel.js";
 import "./oklch-wheel.js";
 
@@ -31,7 +31,7 @@ export type PaletteChange = { base: Oklch; palette: Oklch[] };
 /**
  * A compact Kuler-like palette picker: an `<oklch-wheel>`, an anchor color
  * field (any CSS color), a scheme, steps, and lightness. All color math lives
- * in ./oklch.ts.
+ * in ../index.ts.
  *
  * Fires `change` with `detail: { base, palette }` on user edits.
  */

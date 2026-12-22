@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 export default defineConfig({
   build: {
     lib: {
-      entry: ["src/oklch.ts", "src/oklch-wheel.ts", "src/oklch-palette.ts"],
+      entry: ["src/index.ts", "src/components/oklch-wheel.ts", "src/components/oklch-palette.ts"],
       formats: ["es"],
     },
     rollupOptions: {

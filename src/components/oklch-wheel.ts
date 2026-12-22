@@ -1,7 +1,7 @@
 import { LitElement, html, svg, css } from "lit";
 import { customElement, property } from "lit/decorators.js";
-import * as k from "./oklch.js";
-import type { Oklch } from "./oklch.js";
+import * as k from "../index.js";
+import type { Oklch } from "../index.js";
 
 /** Chroma at the wheel's rim. P3 tops out near 0.37. */
 export const MAX_C = 0.37;
