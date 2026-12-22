@@ -1,0 +1,52 @@
+{
+  "name": "turpentine",
+  "version": "0.1.0",
+  "description": "Functions for generating color palettes in OKLCH",
+  "keywords": [
+    "oklch",
+    "color",
+    "palette",
+    "contrast",
+    "lit"
+  ],
+  "license": "MIT",
+  "author": "Gordon Brander",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/oklch.d.ts",
+      "default": "./dist/oklch.js"
+    },
+    "./wheel": {
+      "types": "./dist/oklch-wheel.d.ts",
+      "default": "./dist/oklch-wheel.js"
+    },
+    "./palette": {
+      "types": "./dist/oklch-palette.d.ts",
+      "default": "./dist/oklch-palette.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "./src/oklch-wheel.ts",
+    "./src/oklch-palette.ts",
+    "./dist/oklch-wheel.js",
+    "./dist/oklch-palette.js"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && tsc -p tsconfig.build.json",
+    "test": "node --test src/*.test.ts",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "dependencies": {
+    "lit": "^3.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}
