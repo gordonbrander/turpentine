@@ -85,6 +85,8 @@ The library also includes some lightweight web components for generating palette
 <oklch-palette value="oklch(70% 0.15 30)" harmony="triadic"></oklch-palette>
 ```
 
+The components are built with [Lit](https://lit.dev), a peer dependency: `npm install lit` to use them.
+
 ### `<oklch-palette>`
 
 A compact palette picker: a wheel, an anchor color field (any CSS color), a scheme menu, steps and lightness, and a strip of swatches. Click a swatch to copy its CSS.
