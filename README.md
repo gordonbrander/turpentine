@@ -12,7 +12,7 @@ npm install turpentine
 
 ## Using
 
-Colors are plain `{ l, c, h }` objects: lightness 0–1, chroma ≥ 0 (Display P3 tops out near 0.37), hue in degrees. Every function takes colors and returns new ones. There's no DOM and no dependencies.
+Colors are plain `{ l, c, h }` objects: lightness 0–1, chroma ≥ 0 (Display P3 tops out near 0.37), hue in degrees. Every function takes colors and returns new ones.
 
 ```js
 import { oklch, fromHex, triadic, tints, readable, contrast, toCss } from "turpentine";
@@ -75,7 +75,7 @@ Colors aren't gamut-mapped: the browser maps them to the screen when it paints. 
 
 ## Web component
 
-The library also includes some lightweight web components for generating pallettes using an interactive UI.
+The library also includes some lightweight web components for generating palettes using an interactive UI.
 
 ```html
 <script type="module">

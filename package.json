@@ -11,6 +11,12 @@
   ],
   "license": "MIT",
   "author": "Gordon Brander",
+  "homepage": "https://github.com/gordonbrander/turpentine",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gordonbrander/turpentine.git"
+  },
+  "bugs": "https://github.com/gordonbrander/turpentine/issues",
   "type": "module",
   "exports": {
     ".": {
